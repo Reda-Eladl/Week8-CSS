@@ -1,0 +1,50 @@
+
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+}
+
+.parent  {
+ display: flex;
+ flex-wrap: wrap;
+ justify-content: space-around;
+ margin: 40px;
+
+}
+.parent div {
+ background-color: #eee;
+ display: flex;
+ flex-direction: column;
+ justify-content: space-evenly;
+ align-items: center;
+ 
+ margin-bottom: 20px;
+ padding: 20px;
+ 
+ width: 100%;
+}
+
+
+@media (min-Width : 800px) {
+
+    .parent div {
+width: calc(50% - 10px);
+}
+    .parent h3 {
+color: red;
+}
+
+}
+@media (min-Width : 1000px) {
+
+    .parent div {
+width: calc(25% - 10px);
+}
+    .parent h3 {
+color: rgb(4, 73, 4);
+}
+
+}
+
+
